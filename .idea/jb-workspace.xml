@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+    <component name="WorkspaceSettings">
+        <project name="terraform_module" path="$PROJECT_DIR$/tcm_ai_orchestration_engine">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/tcm_ai_orchestration_engine.git" />
+        </project>
+        <project name="ai-api-authentication-lambda" path="$PROJECT_DIR$/misc_lambdas/ai-api-authentication-lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/ai-api-authentication-lambda.git" />
+        </project>
+        <project name="attempt_bootstrap_lambda" path="$PROJECT_DIR$/misc_lambdas/attempt_bootstrap_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/attempt_bootstrap_lambda.git" />
+        </project>
+        <project name="call_analysis_trigger_lambda" path="$PROJECT_DIR$/misc_lambdas/call_analysis_trigger_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/call_analysis_trigger_lambda.git" />
+        </project>
+        <project name="patient_journey_client" path="$PROJECT_DIR$/misc_lambdas/patient_journey_client">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/patient_journey_client.git" />
+        </project>
+        <project name="event_microservice" path="$PROJECT_DIR$/microservices/event_microservice">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/event_microservice.git" />
+        </project>
+        <project name="patient_journey_microservice_lambda" path="$PROJECT_DIR$/microservices/patient_journey_microservice_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/patient_journey_microservice_lambda.git" />
+        </project>
+        <project name="schema_management_lambda" path="$PROJECT_DIR$/microservices/schema_management_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/schema_management_lambda.git" />
+        </project>
+        <project name="voice_callback_lambda" path="$PROJECT_DIR$/misc_lambdas/voice_callback_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/voice_callback_lambda.git" />
+        </project>
+        <project name="schedule_advisor_lambda" path="$PROJECT_DIR$/microservices/schedule_advisor_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/schedule_advisor_lambda.git" />
+        </project>
+        <project name="scheduling_lambda_microservice" path="$PROJECT_DIR$/microservices/scheduling_lambda_microservice">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/scheduling_lambda_microservice.git" />
+        </project>
+        <project name="continue_step_function_lambda" path="$PROJECT_DIR$/analysis_sfn/continue_step_function_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/continue_step_function_lambda.git" />
+        </project>
+        <project name="tcm_initial_outreach_analysis_lambda" path="$PROJECT_DIR$/analysis_sfn/tcm_initial_outreach_analysis_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/tcm_initial_outreach_analysis_lambda.git" />
+        </project>
+        <project name="outreach_analysis_lambda" path="$PROJECT_DIR$/analysis_sfn/outreach_analysis_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/outreach_analysis_lambda.git" />
+        </project>
+        <project name="validation_lambda" path="$PROJECT_DIR$/analysis_sfn/validation_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/validation_lambda.git" />
+        </project>
+        <project name="push_events_lambda" path="$PROJECT_DIR$/analysis_sfn/push_events_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/push_events_lambda.git" />
+        </project>
+        <project name="tcm_consult_ai_lambda" path="$PROJECT_DIR$/orchestration_sfn/tcm_consult_ai_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/tcm_consult_ai_lambda.git" />
+        </project>
+        <project name="hitl_lambda" path="$PROJECT_DIR$/orchestration_sfn/hitl_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/hitl_lambda.git" />
+        </project>
+        <project name="tcm_initiate_patient_outreach" path="$PROJECT_DIR$/orchestration_sfn/tcm_initiate_patient_outreach">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/tcm_initiate_patient_outreach.git" />
+        </project>
+        <project name="tcm_schedule_outreach_lambda" path="$PROJECT_DIR$/orchestration_sfn/tcm_schedule_outreach_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/tcm_schedule_outreach_lambda.git" />
+        </project>
+        <project name="sms_lambda_microservice" path="$PROJECT_DIR$/microservices/sms_lambda_microservice">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/sms_lambda_microservice.git" />
+        </project>
+        <project name="sms_callback_lambda" path="$PROJECT_DIR$/misc_lambdas/sms_callback_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/sms_callback_lambda.git" />
+        </project>
+        <project name="sms_client" path="$PROJECT_DIR$/sms/sms_client">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/sms_client.git" />
+        </project>
+        <project name="initiate_sms_lambda" path="$PROJECT_DIR$/sms/initiate_sms_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/initiate_sms_lambda.git" />
+        </project>
+        <project name="sms_template_microservice" path="$PROJECT_DIR$/microservices/sms_template_microservice">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/sms_template_microservice.git" />
+        </project>
+        <project name="judge_agent" path="$PROJECT_DIR$/analysis_sfn/judge_agent">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/judge_agent.git" />
+        </project>
+        <project name="event_client_lambda" path="$PROJECT_DIR$/misc_lambdas/event_client_lambda">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/event_client_lambda.git" />
+        </project>
+        <project name="schedule_advisor_client" path="$PROJECT_DIR$/misc_lambdas/schedule_advisor_client">
+            <vcs id="Git" remoteUrl="https://github.com/PatientPing/schedule_advisor_client.git" />
+        </project>
+        <option name="workspace" value="true" />
+    </component>
+</project>

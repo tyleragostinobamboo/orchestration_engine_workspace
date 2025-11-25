@@ -1,0 +1,96 @@
+// Project-local debug tasks
+//
+// For more documentation on how to configure debug tasks,
+// see: https://zed.dev/docs/debugger
+[
+    {
+        "label": "Current Python File Int",
+        "adapter": "Debugpy",
+        "request": "launch",
+        "cwd": "$ZED_DIRNAME",
+        "program": "$ZED_FILE",
+        "env": {
+            "AWS_PROFILE": "bh-nonprod-careco@Operator",
+            "PATIENT_JOURNEY_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:079655036558:function:tcm-int-patient-journey-microservice",
+            "SCHEDULE_ADVISOR_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:079655036558:function:tcm-int-schedule-advisor-microservice",
+            "SCHEMA_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:079655036558:function:tcm-int-schema-microservice",
+            "SCHEMA_SERVICE_ARN": "arn:aws:lambda:us-east-1:079655036558:function:tcm-int-schema-microservice",
+            "VOICE_API_KEY": "sandbox/orchestration-engine/retell-api-key-20250804194647212800000007",
+            "TOKEN_TABLE": "tcm-int-step-token-registry",
+            "EVENT_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:079655036558:function:tcm-int-event-publisher-microservice"
+        }
+    },
+    {
+        "label": "Current Python File Sandbox",
+        "adapter": "Debugpy",
+        "request": "launch",
+        "cwd": "$ZED_DIRNAME",
+        "program": "$ZED_FILE",
+        "env": {
+            "ANALYSIS_STEP_FUNCTION_ARN": "arn:aws:states:us-east-1:688891188534:stateMachine:tcm-sandbox-analysis",
+            "BIH_API_ENDPOINT": "https://careco.qa.hbu.co",
+            "BOOTSTRAP_SERVICE": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-attempt_bootstrap_lambda",
+            "CLIENT_ID_SECRET_ARN": "arn:aws:secretsmanager:us-east-1:688891188534:secret:sandbox/orchestration-engine/bih-oauth-client-id-20250804194645389200000003-IwbmEQ",
+            "CLIENT_SECRET_SECRET_ARN": "arn:aws:secretsmanager:us-east-1:688891188534:secret:sandbox/orchestration-engine/bih-oauth-client-secret-20250804194645373300000001-Sp2CSi",
+            "EVENT_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-event-publisher-microservice",
+            "LOGGING_TABLE_NAME": "tcm-sandbox-journey-initiation-log",
+            "LOOKUP_TABLE_NAME": "tcm-sandbox-journey-initiation-lookup",
+            "OAUTH_AUDIENCE": "https://careco.qa.hbu.co",
+            "OAUTH_ENDPOINT": "https://careco-nonprod.auth.hbu.co/oauth/token",
+            "OAUTH_GRANT_TYPE": "client_credentials",
+            "ORCHESTRATION_CONFIG_TABLE": "tcm-sandbox-orchestration-requirements-config",
+            "PATIENT_JOURNEY_LAMBDA": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-patient-journey-microservice",
+            "PATIENT_JOURNEY_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-patient-journey-microservice",
+            "SCHEDULE_ADVISOR_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-schedule-advisor-microservice",
+            "SCHEMA_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-schema-microservice",
+            "TOKEN_TABLE": "tcm-sandbox-step-token-registry"
+        }
+    },
+    {
+        "label": "Python Tests",
+        "adapter": "Debugpy",
+        "request": "launch",
+        "cwd": "$ZED_DIRNAME/../",
+        "args": [
+            "$ZED_FILE"
+        ],
+        "module": "unittest",
+        "env": {
+            "AWS_PROFILE": "pp-nonprod-analytics-sandbox@Administrator",
+            "EVENT_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-event-publisher-microservice",
+            "PATIENT_JOURNEY_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-patient-journey-microservice",
+            "SCHEDULE_ADVISOR_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-schedule-advisor-microservice",
+            "SCHEMA_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:688891188534:function:tcm-sandbox-schema-microservice",
+            "RETELL_API_KEY_SECRET": "sandbox/orchestration-engine/retell-api-key-20250804194647212800000007"
+        }
+    },
+    {
+        "label": "Current Python File Localstack",
+        "adapter": "Debugpy",
+        "request": "launch",
+        "cwd": "$ZED_DIRNAME",
+        "program": "$ZED_FILE",
+        "env": {
+            "AWS_PROFILE": "pp-nonprod-analytics-sandbox@Administrator",
+            "EVENT_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:000000000000:function:event_publisher",
+            "PATIENT_JOURNEY_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:000000000000:function:journey_microservice",
+            "SCHEDULE_ADVISOR_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:000000000000:function:schedule_advisor",
+            "SCHEMA_MICROSERVICE_ARN": "arn:aws:lambda:us-east-1:000000000000:function:schema_microservice",
+            "VOICE_API_KEY": "terraform-20250827180738134500000001",
+            "AWS_ENDPOINT_URL": "http://localhost:4566",
+            "PATIENT_JOURNEY_TABLE": "tcm-local-patient_journeys",
+            "TASK_TOKENS_TABLE": "tcm-task-tokens",
+            "SCHEMA_TABLE_NAME": "tcm-local-schema_registry",
+            "LOOKUP_TABLE_NAME": "tcm-local-journey-initiation-lookup",
+            "LOGGING_TABLE_NAME": "tcm-local-journey-initiation-log",
+            "CLIENT_ID_SECRET_ARN": "arn:aws:secretsmanager:us-east-1:000000000000:secret:bih_oauth_client_id",
+            "CLIENT_SECRET_SECRET_ARN": "arn:aws:secretsmanager:us-east-1:000000000000:secret:bih_oauth_client_secret",
+            "OAUTH_AUDIENCE": "https://careco.qa.hbu.co",
+            "OAUTH_GRANT_TYPE": "client_credentials",
+            "OAUTH_ENDPOINT": "https://careco-nonprod.auth.hbu.co/oauth/token",
+            "BIH_API_ENDPOINT": "https://careco.qa.hbu.co",
+            "ANALYSIS_STEP_FUNCTION_ARN": "arn:aws:states:us-east-1:000000000000:stateMachine:tcm-a",
+            "TOKEN_TABLE": "tcm-task-tokens"
+        }
+    }
+]
